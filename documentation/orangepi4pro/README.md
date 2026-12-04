@@ -32,7 +32,7 @@ https://github.com/djairjr/Armbian_OrangePi4Pro_Full_Setup.
 
 ## What this branch changes
 
-Six commits on top of `armbian/build`:
+Six commits on top of `armbian/build`, plus the commit that adds this documentation:
 
 | Commit | Change |
 |---|---|
@@ -43,4 +43,3 @@ Six commits on top of `armbian/build`:
 | 5 | Kernel config of the working board |
 | 6 | Board defaults: boot environment, initramfs and HDMI scripts, overlay `hdmi-1080p` |
 
-The last commit adds this documentation.
